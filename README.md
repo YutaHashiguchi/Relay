@@ -24,19 +24,19 @@ https://relay-three-eta.vercel.app
 
 #### トップページ
 
-![トップページ](./docs/images/top.png)
+![トップページ](./docs/images/top.gif)
 
 #### 作品詳細
 
-![作品詳細](./docs/images/story-detail.png)
+![作品詳細](./docs/images/story-detail.gif)
 
 #### 続きを書く画面
 
-![続きを書く画面](./docs/images/post-create.png)
+![続きを書く画面](./docs/images/post-create.gif)
 
 #### AI要約
 
-![AI要約](./docs/images/ai-summary.png)
+![AI要約](./docs/images/ai-summary.gif)
 
 ### デモアカウント
 
